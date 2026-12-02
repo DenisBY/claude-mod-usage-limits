@@ -18,4 +18,6 @@ claude plugin install usage-limits --marketplace DenisBY/claude-mod-usage-limits
 
 In the desktop app, where `/plugin` does not run: click + next to the prompt box, then Plugins, Add marketplace with `DenisBY/claude-mod-usage-limits`, then Add plugin.
 
-The repository is private: the install works only for people who can read it on GitHub and whose machine already holds a git credential for github.com (an SSH key, or `gh auth login` then `gh auth setup-git`).
+## License
+
+MIT, see `LICENSE`. The reset-time arithmetic is adapted from the [usage-meter](https://github.com/jacobrakaiFoundation/claude-mods) mod by Jacobrakai Foundation, also MIT.
