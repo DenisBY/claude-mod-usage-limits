@@ -1,5 +1,13 @@
 {
   "name": "claude-mod-usage-limits",
-  "owner": { "name": "DenisBY" },
-  "plugins": [{ "name": "usage-limits", "source": "./" }]
+  "owner": {
+    "name": "DenisBY"
+  },
+  "plugins": [
+    {
+      "name": "usage-limits",
+      "source": "./"
+    }
+  ],
+  "description": "One Claude Code mod: usage-limits, a usage_limits tool that reports subscription rate-limit use"
 }
