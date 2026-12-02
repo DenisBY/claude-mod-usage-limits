@@ -1,0 +1,5 @@
+{
+  "name": "claude-mod-usage-limits",
+  "owner": { "name": "DenisBY" },
+  "plugins": [{ "name": "usage-limits", "source": "./" }]
+}
